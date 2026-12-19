@@ -18,7 +18,6 @@
             - Wastelander
           availableJobs:
             Wastelander: [ -1, -1 ]
-            NCRRangerStandard: [ 2, 2 ] #Sirius Add: РјРёРіСЂР°С†РёСЏ СЃ СѓРґР°Р»С‘РЅРЅРѕР№ SM-СЂРѕР»Рё
             # N14LegionGladiator: [ 0, 1 ] #Sirius Add: РјРёРіСЂР°С†РёСЏ СЃ СѓРґР°Р»С‘РЅРЅРѕР№ SM-СЂРѕР»Рё
             # WastelandScavenger: [ 3, 5 ]
             WastelandReporter: [ 1, 2 ]
@@ -45,11 +44,12 @@
             # NCRRO: [ 1, 1 ] # #Misfits Add - NCR QM slot
             #NCRChiefRanger: [ 1, 1 ]  # #Misfits Change - admin-only Chief Ranger; renamed from ChiefRanger
             NCRVeteranRanger: [ 1, 1 ] # #Misfits Change - renamed from RangerVeteran
-            NCRRangerMedic: [ 1, 1 ] #Sirius Add
+            NCRRangerMedic: [ 2, 2 ] # Sirius-Edit
+            NCRRangerStandard: [ 2, 2 ] #Sirius-Edit
             # NCRFieldRanger: [ 3, 3 ]   #Sirius Change - restored Field Ranger role slot
 
             #NCRPatrolRanger: [ 2, 2 ]  # #Misfits Change - renamed from RangerRecruit (was Patrol Ranger by FTL)
-            # NCRRangerRecruit: [ 3, 3 ] #Sirius Fix: СЃР»РѕС‚ РїРѕРґ Р°РєС‚СѓР°Р»СЊРЅС‹Р№ СЃРїР°РІРЅРµСЂ СЂРµРєСЂСѓС‚Р°
+            NCRRangerRecruit: [ 2, 2 ] # Sirius-Edit
             #NCRFirstSergeant: [ 1, 1 ]
             #NCRStaffSergeant: [ 1, 1 ] # #Misfits Removed - replaced by NCRHeavyTrooper as T5 specialist slot
             # NCRHeavyTrooper: [ 2, 2 ] # #Misfits Add - Heavy Trooper: 2 slots, between Specialist and Sergeant
